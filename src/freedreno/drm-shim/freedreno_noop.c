@@ -221,6 +221,11 @@ static const struct msm_device_info device_infos[] = {
       .gmem_size = 1024 * 1024,
    },
    {
+      .gpu_id = 418,
+      .chip_id = CHIPID(4, 1, 8, 0xff),
+      .gmem_size = 512 * 1024,
+   },
+   {
       .gpu_id = 420,
       .chip_id = CHIPID(4, 2, 0, 0xff),
       .gmem_size = 1536 * 1024,

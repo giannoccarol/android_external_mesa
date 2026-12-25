@@ -230,6 +230,7 @@ add_gpus([
 
 add_gpus([
         GPUId(405),
+        GPUId(418),
         GPUId(420),
         GPUId(430),
     ], GPUInfo(
